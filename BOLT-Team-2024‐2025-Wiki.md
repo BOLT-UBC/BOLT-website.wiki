@@ -1,11 +1,7 @@
 <h1>Passwords</h1>
 
-platform | username/email | password
--- | -- | --
-dev gmail | developer@boltubc.com | BoltDev2024!!
-tina’s bolt gmail | yu.tina@boltubc.com | BoltubcDEV2024!
-admin | info@boltubc.com | Boltubcadmin2023!
-
+<p><a href="https://docs.google.com/spreadsheets/d/1V-u6zCkN36K3rOLrep_xydm46Sdvr_P-VyV5tCn4uQE/edit?usp=sharing">Spreadsheet Link Here</a></p>
+<p>Please Request access stating your name and role. Access granted using developer@boltubc.com account</p>
 
 <h1>Set Up and Access</h1>
 <p>the following should be accessed from your own account added to the workspace</p>
