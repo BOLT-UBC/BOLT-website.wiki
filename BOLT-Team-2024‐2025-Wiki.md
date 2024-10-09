@@ -10,8 +10,8 @@
 <p><a href="https://github.com/BOLT-UBC">https://github.com/BOLT-UBC</a></p>
 <p>website repository</p>
 <p><a href="https://github.com/BOLT-UBC/BOLT-website">https://github.com/BOLT-UBC/BOLT-website</a></p>
-<p>planning board</p>
-<p><a href="https://github.com/orgs/BOLT-UBC/projects/1">https://github.com/orgs/BOLT-UBC/projects/1</a></p>
+<p>task backlog</p>
+<p><a href="https://github.com/BOLT-UBC/BOLT-website/issues">https://github.com/BOLT-UBC/BOLT-website/issues</a></p>
 <p>the following is accessed through a <strong>bolt account</strong></p>
 <h3>Domain</h3>
 <p><a href="https://account.squarespace.com/domains/managed/boltubc.com">https://account.squarespace.com/domains/managed/boltubc.com</a></p>
