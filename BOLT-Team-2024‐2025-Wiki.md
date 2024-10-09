@@ -24,11 +24,14 @@
 <li>Our weekly meetings are Tuesday 8pm</li>
 </ul>
 <h3>git</h3>
+<li>production code is in main branch, create new branch for features/bug fixes then submit a PR (see development process) to merge code</li>
+<li>to avoid merge conflicts, communicate in channel</li>
+<li>main branch has branch protection, but in the case of an issue or you accidentally made a mistake, don't use dangerous commands like git push --force or git reset to try to fix it without consulting the team</li>
 <h3>development process</h3>
 <ul>
 <li>During weekly meetings devs meetup and groom tasks/assign them.</li>
 <li>Coding during the week. Ask questions throughout the week so you can get them answered and continue with with; don’t wait and idle until next meeting to ask something</li>
-<li>Submit a PR (pull request) on GitHub. On the PR, please submit proof of manual testing of this feature (this can be a screenshot or video). Reviewers will then verify that all acceptance criteria has been met, review code quality, then approve the PR for merge.</li>
+<li>Submit a PR (pull request) on GitHub. On the PR, please submit proof of manual testing of this feature (this can be a screenshot or video). Two reviewers will then verify that all acceptance criteria has been met, review code quality, then approve the PR for merge.</li>
 <li>PR will get merged with main codebase.</li>
 <li>When the next week comes around, Tina will save a copy of the current build (for backup) then push the new build to production. (A meeting can be held in the future to discuss automatic deployments).</li>
 <li>Have demos to boost morale!</li>
